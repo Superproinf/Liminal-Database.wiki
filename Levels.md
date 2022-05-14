@@ -17,4 +17,4 @@ There's not much thing to Know about this level, just an Really Dark **(Flashlig
 If you are being Chased by Partygoer, Run Immediatly and find an Exit if possible, There's alot Partygoer around, you should Avoid them At all costs.
 
 ## Logs (Public)
-[LOG]
+[[LOGS] (2)](https://github.com/Superproinf/Liminal-Database/blob/main/Database/Logs/Level%2018)
