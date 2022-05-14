@@ -16,5 +16,12 @@ There's not much thing to Know about this level, just an Really Dark **(Flashlig
 
 If you are being Chased by Partygoer, Run Immediatly and find an Exit if possible, There's alot Partygoer around, you should Avoid them At all costs.
 
+## Enterance and Exits
+### Enterance
+1. Enter **Level 18 "The Darkness Hell"** By entering and Blacked Out Windows, have 13.28% to end up here.
+### Exits
+1. Find an Exit Door Labled "H9" will send you to **Level 19**.
+2. Find an Exit Door Labled "H7" will send you to **Level 17** (The Fake exit).
+
 ## Logs (Public)
 [[LOGS] (2)](https://github.com/Superproinf/Liminal-Database/blob/main/Database/Logs/Level%2018)
