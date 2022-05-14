@@ -28,4 +28,4 @@ If you are being Chased by Partygoer, Run Immediatly and find an Exit if possibl
 
 ## Images
 ![Level18](https://user-images.githubusercontent.com/90308183/168408743-81537b04-609c-49b8-ba68-9e0d33d1be40.png)
-
+![Level18Exit](https://user-images.githubusercontent.com/90308183/168408969-3f252b9b-a281-444b-a9fb-af9dec6429c2.png)
