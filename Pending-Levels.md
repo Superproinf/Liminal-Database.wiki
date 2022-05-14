@@ -9,7 +9,7 @@ There's not much thing to Know about this level, just an Really Dark **(Flashlig
 
 ## Entities [1]
 >There's only an Entity is Confirmed, But it's Class 3 Due to **Undocumented Entities Counts** and **Pitch Black**.
-### Partygoer
+### Partygoer ``Temporary``
 >Chances: 100% ``Due to Undocumented Entities Counts, It will stay at 100% until M.E.G has Confirmed an Other Entities Habit.``
 
 >An Fully Yellow Concrete Body, with an Happy Face.
