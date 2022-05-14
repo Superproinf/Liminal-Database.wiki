@@ -25,3 +25,7 @@ If you are being Chased by Partygoer, Run Immediatly and find an Exit if possibl
 
 ## Logs (Public)
 [[LOGS] (2)](https://github.com/Superproinf/Liminal-Database/blob/main/Database/Logs/Level%2018)
+
+## Images
+![Level18](https://user-images.githubusercontent.com/90308183/168408743-81537b04-609c-49b8-ba68-9e0d33d1be40.png)
+
