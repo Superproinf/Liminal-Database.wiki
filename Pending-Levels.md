@@ -54,3 +54,9 @@ Essentials: This level have an rare chance that will give you Water and Almond W
 > This rarely Show up, so if you find that, just go through and you can be sent there.
 2. If you go back to the door where you have entered, you will Be sent back to **Level 5 "Fogged Bridge"**.
 3. Instead, If you find an Hammer, break the glass and you will be sent to **[NOT WRITEN]**
+
+## Logs [NO LOGS IS WRITEN, AWAITING M.E.G.]
+> No logs is writen by for now, M.E.G is currently attempting to write the Logs.
+
+## Images
+![level5](https://user-images.githubusercontent.com/90308183/168480642-37f3c46e-4e10-4154-b01c-114ff414ce47.png)
