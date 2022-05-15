@@ -48,7 +48,7 @@ Essentials: This level have an rare chance that will give you Water and Almond W
 
 ## Enterances and Exits
 ### Enterances
-1. By entering this level, Ypu will have to find dirt wall with a wooden door and a copper handle oddly placed on, Going through will send you there.
+1. By entering this level, You will have to find dirt wall with a wooden door and a copper handle oddly placed on, Going through will send you there.
 ### Exits
 1. If you travel far enough, you will find an Flooded Hallway with School Theme, you will be sent to **Level 6 "Flooded School"**.
 > This rarely Show up, so if you find that, just go through and you can be sent there.
