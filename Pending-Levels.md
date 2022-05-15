@@ -41,7 +41,7 @@ Level 5 is an Ocean Aquarium which is an Nicely place for you to chill out, No e
 This level have an Long hallway with Strong glass leading to Big fish tank, the Fish is not Hostile much to you, so you don't need to be scared here.
 
 Essentials: This level have an rare chance that will give you Water and Almond Water, they are safe to drink. Upon entery, you will find an Help Desk at Left of Exit, there can have an rare chance to give you Foods Like Chips, more.
->There's also an rare chance to give you Hammer to Break glass that will lead you to **Level 19**.
+>There's also an rare chance to give you Hammer to Break glass that will lead you to **[NOT WRITEN]**.
 
 ## Entites [0]
 >No Entites can be found here, you are exteremely safe until you exit this level, Feel free to relax before going any further.
